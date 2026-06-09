@@ -1,0 +1,76 @@
+<DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>UPC Présence</title>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: white;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      color: #f0f0f0;
+      margin-bottom: 25px;
+      font-weight: 400;
+    }
+
+    #qrcode {
+      padding: 20px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease;
+    }
+
+    #qrcode:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 30px;
+      color: white;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <h1>UPC Présence</h1>
+  <h2>Scanner pour enregistrer votre présence</h2>
+  <div id="qrcode"></div>
+
+  <footer>Université Protestante au Congo © 2026</footer>
+
+  <script>
+    // Lien ou texte encodé dans le QR code
+    var contenu = "https://exemple.com/fiche-presence";
+    new QRCode(document.getElementById("qrcode"), {
+      text: contenu,
+      width: 200,
+      height: 200
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
